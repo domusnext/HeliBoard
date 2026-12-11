@@ -27,11 +27,11 @@ android {
     }
 
     defaultConfig {
-        applicationId = "helium314.keyboard"
+        applicationId = "ai.domusnext.norimini.keyboard"
         minSdk = 21
         targetSdk = 35
-        versionCode = 3603
-        versionName = "3.6"
+        versionCode = 1
+        versionName = "0.1.0"
         ndk {
             abiFilters.clear()
             abiFilters.addAll(listOf("armeabi-v7a", "arm64-v8a", "x86", "x86_64"))
